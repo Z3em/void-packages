@@ -1,6 +1,6 @@
 # Template file for 'ollama-bin'
 pkgname=ollama-bin
-version=0.40.18
+version=0.40.19
 revision=1
 archs="x86_64"
 short_desc="Run large language models locally - precompiled binaries"
@@ -8,7 +8,7 @@ maintainer="Z3em <anem@protonmail.com>"
 license="MIT"
 homepage="https://ollama.com/"
 distfiles="https://github.com/ollama/ollama/releases/download/v${version}/ollama-linux-amd64.tar.zst"
-checksum=b82649006cb5b54ed1237fa2d1a26a7f939a4fd03150033759acbff7ff315adf
+checksum=8eb99f9dd91c82f4c51a2c891415bfbdf07bd43f627d82514c47dfd613d2070f
 system_accounts="_ollama"
 _ollama_homedir="/var/lib/ollama"
 make_dirs="/var/lib/ollama 0750 _ollama _ollama"
