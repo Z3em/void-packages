@@ -1,6 +1,6 @@
 # Template file for 'opencode-bin'
 pkgname=opencode-bin
-version=2.4.4
+version=2.4.5
 revision=1
 archs="x86_64* aarch64*"
 depends="ripgrep"
@@ -16,19 +16,19 @@ nopie=yes
 case "$XBPS_TARGET_MACHINE" in
 	x86_64)
 		_dist_arch=x64
-		_checksum=199f7fedf5d86784d2143a1d2315a38dd1f1f98431acac2caf96e01391fed251
+		_checksum=b8267b620dc96ff1b093c25a601226e315c346b9eb9a5ab0a8be5849ac871c7e
 		;;
 	x86_64-musl)
 		_dist_arch=x64-musl
-		_checksum=005f93d1c964d609b2bf5f1e126bc88a38267820ba2254fec14a0d5a586addce
+		_checksum=04241cfa1eeb963d7b086ccb59f7b263abff73786a33b773ddc40634e092e402
 		;;
 	aarch64)
 		_dist_arch=arm64
-		_checksum=442f7da51e81ce8e56a3006452e5a1dd6d9cfdf0057e094023bbc0c978c04d45
+		_checksum=057ac6274a93efb63f6356d4f3f32b3c76873a787abcdbd913a540c841939bfa
 		;;
 	aarch64-musl)
 		_dist_arch=arm64-musl
-		_checksum=4d48d27de4718d4ea8b618cec9b345c0f67cb58a83740fb0216f326b28f6f62a
+		_checksum=6d79a6b80d548bda6fd210454942449ce01f2059e2489350bcbd4d5d6fd85b98
 		;;
 esac
 
