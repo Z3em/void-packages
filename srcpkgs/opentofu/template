@@ -1,6 +1,6 @@
 # Template file for 'opentofu'
 pkgname=opentofu
-version=1.13.9
+version=1.13.12
 revision=1
 build_style=go
 go_import_path="github.com/opentofu/${pkgname}"
@@ -12,4 +12,4 @@ license="MPL-2.0"
 homepage="https://opentofu.org/"
 changelog="https://github.com/opentofu/opentofu/releases"
 distfiles="https://github.com/opentofu/opentofu/archive/v${version}.tar.gz"
-checksum=acb73b84a4f32150f8a097841fe2c48a2e13d35656ddab4851f46a4d681cdde4
+checksum=f50b8eeb3b017477484ca6de1b628a0a031dac70a0b7ce585cde81c480ce2b3c

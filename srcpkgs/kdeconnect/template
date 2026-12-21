@@ -1,12 +1,11 @@
 # Template file for 'kdeconnect'
 # group=kde-gear
 pkgname=kdeconnect
-version=26.08.1
+version=26.12.0
 revision=1
 build_style=cmake
 configure_args="-DWaylandScanner_EXECUTABLE=/usr/bin/wayland-scanner
- -DKDE_INSTALL_QMLDIR=lib/qt6/qml -DBLUETOOTH_ENABLED=ON
- -DKDE_INSTALL_QTPLUGINDIR=lib/qt6/plugins"
+ -DBLUETOOTH_ENABLED=ON"
 hostmakedepends="extra-cmake-modules qt6-tools
  pkg-config wayland-devel qt6-base python3 kf6-kdoctools kf6-kpackage kf6-kconfig
  kf6-kpackage kf6-kcoreaddons gettext qt6-declarative-host-tools
@@ -18,7 +17,7 @@ makedepends="kf6-kcmutils-devel kf6-kconfigwidgets-devel kf6-kdbusaddons-devel
  kf6-kpackage-devel kf6-kpeople-devel kf6-kwayland-devel kf6-kitemmodels-devel
  kf6-kcrash-devel libei-devel libevdev-devel libfakekey-devel qca-qt6-devel
  pulseaudio-qt-devel qt6-base-private-devel qt6-connectivity-devel
- qt6-multimedia-devel kirigami-addons-devel"
+ qt6-multimedia-devel kirigami-addons-devel kf6-solid-devel"
 depends="kde-cli-tools qca-qt6 fuse-sshfs kf6-kirigami kf6-qqc2-desktop-style
  breeze-icons kirigami-addons qt6-plugin-tls-openssl kf6-sonnet
  kf6-kitemmodels"
@@ -28,5 +27,5 @@ maintainer="John <me@johnnynator.dev>"
 license="GPL-2.0-or-later"
 homepage="https://kdeconnect.kde.org"
 distfiles="${KDE_SITE}/release-service/${version}/src/${pkgname}-kde-${version}.tar.xz"
-checksum=2aed54ecd6b88a91d047714b384d7bd20d0a8d8bf399923c73cf3509372b36e0
+checksum=8f0ee42ffd11885735bc0bb58efab56d82f0aa6a466fdc6fd60fed24cd30d245
 python_version=3
