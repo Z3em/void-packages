@@ -1,7 +1,7 @@
 # Template file for 'protonmail-bridge'
 pkgname=protonmail-bridge
-version=3.27.2
-revision=2
+version=3.27.3
+revision=1
 archs="x86_64* aarch64* riscv64*"
 build_style=cmake
 build_helper="qmake6 go"
@@ -25,7 +25,7 @@ maintainer="Orphaned <orphan@voidlinux.org>"
 license="GPL-3.0-or-later"
 homepage="https://proton.me/mail/bridge"
 distfiles="https://github.com/ProtonMail/proton-bridge/archive/refs/tags/v${version}.tar.gz"
-checksum=720ced16f25b6f92758f2117edc9ccd7511c66202097ba6b1630ab29d6b097b6
+checksum=f7e8b7201f4903e20360505f1c24781e919082e1b1ae4ce11fff85346a4bcd3f
 nopie_files="/usr/libexec/protonmail/bridge"
 nocross="protobuf generation fails"
 
